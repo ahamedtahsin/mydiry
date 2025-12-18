@@ -1,0 +1,2 @@
+# mydiry
+newspaper & blog
